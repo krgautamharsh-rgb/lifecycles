@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/app/src/main/res/layout/activity_main.xml">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/app/src/main/res/layout/activity_main.xml" />
+              <option name="originalContent" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt;&#10;&lt;androidx.constraintlayout.widget.ConstraintLayout&#10;    xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;&#10;    xmlns:tools=&quot;http://schemas.android.com/tools&quot;&#10;    xmlns:app=&quot;http://schemas.android.com/apk/res-auto&quot;&#10;    android:id=&quot;@+id/main&quot;&#10;    android:layout_width=&quot;match_parent&quot;&#10;    android:layout_height=&quot;match_parent&quot;&#10;    tools:context=&quot;.MainActivity&quot;&gt;&#10;    &lt;TextView&#10;      android:layout_width=&quot;wrap_content&quot;&#10;      android:layout_height=&quot;wrap_content&quot;&#10;      android:text=&quot;sadfjaskfjdaljsdfla&quot;&#10;      app:layout_constraintBottom_toBottomOf=&quot;parent&quot;&#10;      app:layout_constraintStart_toStartOf=&quot;parent&quot;&#10;      app:layout_constraintEnd_toEndOf=&quot;parent&quot;&#10;      app:layout_constraintTop_toTopOf=&quot;parent&quot; /&gt;&#10;&#10;&#10;    &lt;androidx.fragment.app.FragmentContainerView&#10;        app:layout_constraintTop_toTopOf=&quot;parent&quot;&#10;        app:layout_constraintStart_toStartOf=&quot;parent&quot;&#10;        android:id=&quot;@+id/fragment_container_view&quot;&#10;        android:layout_width=&quot;wrap_content&quot;&#10;        android:layout_height=&quot;wrap_content&quot;/&gt;&#10;&#10;  &lt;/androidx.constraintlayout.widget.ConstraintLayout&gt;" />
+              <option name="updatedContent" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt;&#10;&lt;androidx.constraintlayout.widget.ConstraintLayout&#10;    xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;&#10;    xmlns:tools=&quot;http://schemas.android.com/tools&quot;&#10;    xmlns:app=&quot;http://schemas.android.com/apk/res-auto&quot;&#10;    android:id=&quot;@+id/main&quot;&#10;    android:layout_width=&quot;match_parent&quot;&#10;    android:layout_height=&quot;match_parent&quot;&#10;    tools:context=&quot;.MainActivity&quot;&gt;&#10;    &lt;TextView&#10;      android:layout_width=&quot;wrap_content&quot;&#10;      android:layout_height=&quot;wrap_content&quot;&#10;      android:text=&quot;sadfjaskfjdaljsdfla&quot;&#10;      app:layout_constraintBottom_toBottomOf=&quot;parent&quot;&#10;      app:layout_constraintStart_toStartOf=&quot;parent&quot;&#10;      app:layout_constraintEnd_toEndOf=&quot;parent&quot;&#10;      app:layout_constraintTop_toTopOf=&quot;parent&quot; /&gt;&#10;&#10;&#10;    &lt;androidx.fragment.app.FragmentContainerView&#10;        app:layout_constraintTop_toTopOf=&quot;parent&quot;&#10;        app:layout_constraintStart_toStartOf=&quot;parent&quot;&#10;        android:id=&quot;@+id/fragment_container_view&quot;&#10;        android:layout_width=&quot;wrap_content&quot;&#10;        android:layout_height=&quot;wrap_content&quot;/&gt;&#10;&#10;    &lt;Button&#10;        android:id=&quot;@+id/btn_show_dialog&quot;&#10;        android:layout_width=&quot;wrap_content&quot;&#10;        android:layout_height=&quot;wrap_content&quot;&#10;        android:text=&quot;Show Transparent Dialog&quot;&#10;        app:layout_constraintTop_toBottomOf=&quot;@id/fragment_container_view&quot;&#10;        app:layout_constraintStart_toStartOf=&quot;parent&quot;&#10;        app:layout_constraintEnd_toEndOf=&quot;parent&quot;&#10;        app:layout_constraintBottom_toBottomOf=&quot;parent&quot;/&gt;&#10;&#10;  &lt;/androidx.constraintlayout.widget.ConstraintLayout&gt;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/app/src/main/res/values/styles.xml">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/app/src/main/res/values/styles.xml" />
+              <option name="updatedContent" value="&lt;resources&gt;&#10;    &lt;style name=&quot;Theme.TransparentDialog&quot; parent=&quot;Theme.AppCompat.Dialog&quot;&gt;&#10;        &lt;item name=&quot;android:windowBackground&quot;&gt;@android:color/transparent&lt;/item&gt;&#10;        &lt;item name=&quot;android:windowIsTranslucent&quot;&gt;true&lt;/item&gt;&#10;        &lt;item name=&quot;android:windowNoTitle&quot;&gt;true&lt;/item&gt;&#10;        &lt;item name=&quot;android:backgroundDimEnabled&quot;&gt;false&lt;/item&gt;&#10;    &lt;/style&gt;&#10;&lt;/resources&gt;&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
